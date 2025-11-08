@@ -1,0 +1,18 @@
+# Ignore virtual environments
+venv/
+venv310/
+.env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore IDE/project settings
+.vscode/
+.idea/
+
+# Ignore build and dist files
+build/
+dist/
